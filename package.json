@@ -55,7 +55,7 @@
     "url-loader": "^2.3.0",
     "vue-loader": "^15.9.2",
     "vue-svg-loader": "^0.12.0",
-    "vue-template-compiler": "^2.6.12",
+    "vue-template-compiler": "^2.7.16",
     "webpack": "^4.44.2",
     "webpack-cli": "^3.3.11",
     "webpack-extension-reloader": "^1.1.4",
